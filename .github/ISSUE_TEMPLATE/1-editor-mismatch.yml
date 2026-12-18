@@ -1,0 +1,35 @@
+name: An instruction didn't match my Editor
+description: A step named a menu, window, button or setting that you couldn't find, or that worked differently.
+title: "[Mismatch] "
+labels: ["editor-mismatch"]
+body:
+  - type: textarea
+    id: step
+    attributes:
+      label: The step
+      description: The tutorial and step title, and the instruction that didn't match (copy it if you can).
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What you saw instead
+      description: What your Editor actually shows. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: fixed
+    attributes:
+      label: Did "Doesn't match your Editor?" fix it?
+      options:
+        - I didn't try it
+        - Yes, it fixed the step
+        - It tried, but the step was still wrong
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Filled in by the Send feedback button.
+      placeholder: GuideRail 1.0.0 · Unity 6000.6.9f1 · Windows · Unity AI

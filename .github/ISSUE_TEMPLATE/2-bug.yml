@@ -1,0 +1,29 @@
+name: Something went wrong
+description: An error, a check that wouldn't pass when you'd done the step, or anything that didn't work as expected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Include any Console errors (copy the text) and screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: If you know. For a check that wouldn't pass, say which tutorial and step.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Filled in by the Send feedback button.
+      placeholder: GuideRail 1.0.0 · Unity 6000.6.9f1 · Windows · Unity AI
